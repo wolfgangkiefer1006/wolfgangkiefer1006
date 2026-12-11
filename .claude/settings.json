@@ -1,0 +1,11 @@
+{
+  "extraKnownMarketplaces": {
+    "brain": {
+      "source": {
+        "source": "github",
+        "repo": "wolfgangkiefer1006/brain"
+      }
+    }
+  },
+  "enabledPlugins": {}
+}
