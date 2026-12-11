@@ -1,5 +1,8 @@
 # Steuert, welches gemeinsame Wissen aus dem Repo `brain` hier gilt (Aufbau: brain/docs/brain-yml.md).
-themen: {}                      # Corporate Design noch nicht festgelegt (Voreinstellung: fragen)
+themen:
+  corporate-design: aus
+ausnahmen:
+  corporate-design: "Keine Gestaltung im Repo"
 lokal:
   - README.md
 pflicht_ausnahmen:

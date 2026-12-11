@@ -39,7 +39,8 @@ _Wird von `brain/werkzeuge/brain_sync.py` geschrieben. Änderungen nur in `brain
 <!-- brain:themen:start -->
 ## Themen (aus `.brain.yml`, nicht hier bearbeiten)
 
-- Corporate Design KIEFER42.de: noch nicht festgelegt (Voreinstellung `fragen`, ohne Antwort `an`) – siehe Kern, Abschnitt „Themen und Ausnahmen“.
+- Corporate Design KIEFER42.de: gilt hier nicht – Keine Gestaltung im Repo
+- Apple-Plattform (Bedienung und Verhalten): noch nicht festgelegt (Voreinstellung `fragen`, ohne Antwort `aus`) – siehe Kern, Abschnitt „Themen und Ausnahmen“.
 <!-- brain:themen:ende -->
 
 

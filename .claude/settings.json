@@ -7,5 +7,7 @@
       }
     }
   },
-  "enabledPlugins": {}
+  "enabledPlugins": {
+    "kiefer42-corporate-design@brain": false
+  }
 }
