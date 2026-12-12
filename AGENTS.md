@@ -34,6 +34,7 @@ _Wird von `brain/werkzeuge/brain_sync.py` geschrieben. Änderungen nur in `brain
   fragen (an / aus mit Begründung / eigenes Wissen), Antwort in `.brain.yml` eintragen und committen. Danach nicht
   erneut fragen. Ohne Antwortmöglichkeit (automatischer Lauf) gilt die Voreinstellung `ohne_antwort`.
 - Themen mit `an` sind Pflicht: vor passender Arbeit den Skill bzw. die Themen-Datei laden.
+- Aufträge an Sub-Agents nach Thema `subagenten`.
 <!-- brain:kern:ende -->
 
 <!-- brain:themen:start -->
@@ -41,6 +42,7 @@ _Wird von `brain/werkzeuge/brain_sync.py` geschrieben. Änderungen nur in `brain
 
 - Corporate Design KIEFER42.de: gilt hier nicht – Keine Gestaltung im Repo
 - Apple-Plattform (Bedienung und Verhalten): noch nicht festgelegt (Voreinstellung `fragen`, ohne Antwort `aus`) – siehe Kern, Abschnitt „Themen und Ausnahmen“.
+- Sub-Agents (Aufträge, Rückmeldung, Abnahme): noch nicht festgelegt (Voreinstellung `fragen`, ohne Antwort `an`) – siehe Kern, Abschnitt „Themen und Ausnahmen“.
 <!-- brain:themen:ende -->
 
 
