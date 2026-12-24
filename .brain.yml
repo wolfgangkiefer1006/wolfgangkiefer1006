@@ -1,8 +1,8 @@
 # Steuert, welches gemeinsame Wissen aus dem Repo `brain` hier gilt (Aufbau: brain/docs/brain-yml.md).
 themen:
-  corporate-design: aus
+  k42-skill-design-corporate: aus
 ausnahmen:
-  corporate-design: "Keine Gestaltung im Repo"
+  k42-skill-design-corporate: "Keine Gestaltung im Repo"
 lokal:
   - README.md
 pflicht_ausnahmen:
